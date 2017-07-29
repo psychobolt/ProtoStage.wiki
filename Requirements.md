@@ -12,6 +12,10 @@ To enrich the content, we must define a unit of measure. The simplest is a grid 
 
 ## Requirement 2: Generate new concepts from existing designs
 
-### Requirement 2.1: Wireframe assist
+### Requirement 2.1: Auto Wire-frame tool
 
-Prototypes do not come in hand drawn. They also are produced from reused assets (art, models, and code). Prototypes are bult ontop of wireframes. Wireframes can simply be a 2D layout or even literally a wireframe mesh made of primitives. A assist tool can help in quickly come up with different designs.
+Prototypes do not come in hand drawn. They also are produced from reused assets (art, models, and code). Prototypes are built on top of wire-frames. Wire-frames can simply be a 2D layout or even literally a wire-frame mesh made of primitives. A assist tool can help in quickly come up with different designs.
+
+### Requirement 2.2: Additive/Subtractive tools
+
+It may be preferred that wire-frames be created from scratch within the editor.
