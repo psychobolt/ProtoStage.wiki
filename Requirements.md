@@ -6,7 +6,9 @@ Prototypes come in many forms, but the quickest produce are hand drawn. Existing
 
 > Requirement 1: Importer
 
-To enrich the content, we must define a unit of measure.
+To enrich the content, we must define a unit of measure. The simplest is a grid that the user can define the dimension.
 
-> Requirement 2: Grid layout
+> Requirement 2: Grid layout 
+
+
 
