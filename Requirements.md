@@ -23,3 +23,9 @@ It may be preferred that wire-frames be created from scratch within the editor.
 ### Requirement 2.3: Export/preview
 
 Users should be able to finalize changes and select a format they wish to export as. They should also be able to use preview or test manually.
+
+## Requirement 3: Provide demonstration and workflows
+
+### Requirements 3.1: Examples
+
+Every framework should have examples of existing projects for showcasing capabilities and workflows. 
