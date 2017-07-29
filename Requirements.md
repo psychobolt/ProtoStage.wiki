@@ -1,4 +1,4 @@
-> Requirements are ordered by priority
+> Requirements are not ordered by priority
 
 ## Requirement 1: Enrich hand drawn prototypes with interaction and content
 
