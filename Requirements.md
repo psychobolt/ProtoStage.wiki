@@ -1,6 +1,6 @@
 > Requirements are ordered by priority
 
-## Requirement 1: Enrich hand drawn prototypes with interaction and content.
+## Requirement 1: Enrich hand drawn prototypes with interaction and content
 
 ### Requirement 1.1: Support multiple formats
 
@@ -12,6 +12,6 @@ To enrich the content, we must define a unit of measure. The simplest is a grid 
 
 ## Requirement 2: Generate new concepts from existing designs
 
-### Requirement 2.1: Wireframe
+### Requirement 2.1: Wireframe assist
 
-Prototypes do not come in hand drawn. They also are produced from reused assets (art, models, and code). Prototypes are bult ontop of wireframes. Wireframes can simply be a 2D layout or even literally a wireframe mesh made of primitives.
+Prototypes do not come in hand drawn. They also are produced from reused assets (art, models, and code). Prototypes are bult ontop of wireframes. Wireframes can simply be a 2D layout or even literally a wireframe mesh made of primitives. A assist tool can help in quickly come up with different designs.
