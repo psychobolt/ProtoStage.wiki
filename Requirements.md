@@ -19,3 +19,7 @@ Prototypes do not come in hand drawn. They also are produced from reused assets 
 ### Requirement 2.2: Additive/Subtractive tools
 
 It may be preferred that wire-frames be created from scratch within the editor.
+
+### Requirement 2.3: Export/preview
+
+Users should be able to finalize changes and select a format they wish to export as. They should also be able to use preview or test manually.
