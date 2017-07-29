@@ -4,4 +4,9 @@
 
 Prototypes come in many forms, but the quickest produce are hand drawn. Existing hand drawn prototypes come in paper or digital. In most modern designs, digital tend to be preferred due to its efficiency and flexibility. There are many design tools out now that can achieve low and high fidelity prototypes. A nice to have, is a way to import digital formats from existing software.
 
-> Priority 1: Importer
+> Requirement 1: Importer
+
+To enrich the content, we must define a unit of measure.
+
+> Requirement 2: Grid layout
+
