@@ -10,5 +10,4 @@ To enrich the content, we must define a unit of measure. The simplest is a grid 
 
 > Requirement 2: Grid layout 
 
-
-
+## Generate new concepts from existing designs
