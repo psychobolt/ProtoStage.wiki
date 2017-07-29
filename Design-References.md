@@ -1,4 +1,4 @@
-References to design, tools, or assets we may refer to during design.
+References to design, tools, or assets that may refer to the design.
 
 ## Design Tools
 - [Photoshop](http://www.adobe.com/products/photoshop.html) - General purpose tool for photo editing, design, and art
