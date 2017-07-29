@@ -24,6 +24,10 @@ It may be preferred that wire-frames be created from scratch within the editor.
 
 Users should be able to finalize changes and select a format they wish to export as. They should also be able to use preview or test manually.
 
+### Requirement 2.4: Searchable index
+
+Publicly available layouts and wire-frames give the designers a choice to save research time. Designers can narrow down a large data collection of designs using a intuitive search tool.
+
 ## Requirement 3: Provide demonstration and workflows
 
 ### Requirements 3.1: Examples
