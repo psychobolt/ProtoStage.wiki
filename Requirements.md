@@ -11,3 +11,5 @@ Prototypes come in many forms, but the quickest produce are hand drawn. Existing
 To enrich the content, we must define a unit of measure. The simplest is a grid that the user can define the dimension. Most 2D game engines have grid layouts to help simplify level design. The smallest grid are pixels. A dimension size will help define the feature size for a convolutional neural network.
 
 ## Requirement 2: Generate new concepts from existing designs
+
+Prototypes do not come in hand drawn. They also are produced from reused assets (art, models, and code).
