@@ -1,1 +1,1 @@
-Welcome to the ProtoAtelier wiki!
+ProtoAtelier's unofficial reference wiki for outlining the project's goals and outcomes. This wiki is for developers of the project to explode design and future planning.
