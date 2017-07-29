@@ -29,3 +29,7 @@ Users should be able to finalize changes and select a format they wish to export
 ### Requirements 3.1: Examples
 
 Every framework should have examples of existing projects for showcasing capabilities and workflows. 
+
+### Requirements 3.2: Action History
+
+### Requirements 3.3: Workspace
