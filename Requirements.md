@@ -2,12 +2,12 @@
 
 ## Requirement 1: Enrich hand drawn prototypes with interaction and content.
 
-Prototypes come in many forms, but the quickest produce are hand drawn. Existing hand drawn prototypes come in paper or digital. In most modern designs, digital tend to be preferred due to its efficiency and flexibility. There are many design tools out now that can achieve low and high fidelity prototypes. A nice to have, is a way to import digital formats from existing software.
-
 ### Requirement 1.1: Support multiple formats
 
-To enrich the content, we must define a unit of measure. The simplest is a grid that the user can define the dimension. Most 2D game engines have grid layouts to help simplify level design. The smallest grid are pixels. A dimension size will help define the feature size for a convolutional neural network.
+Prototypes come in many forms, but the quickest produce are hand drawn. Existing hand drawn prototypes come in paper or digital. In most modern designs, digital tend to be preferred due to its efficiency and flexibility. There are many design tools out now that can achieve low and high fidelity prototypes. A nice to have, is a way to import digital formats from existing software.
 
 ### Requirement 1.2: Support grid layouts
+
+To enrich the content, we must define a unit of measure. The simplest is a grid that the user can define the dimension. Most 2D game engines have grid layouts to help simplify level design. The smallest grid are pixels. A dimension size will help define the feature size for a convolutional neural network.
 
 ## Requirement 2: Generate new concepts from existing designs
