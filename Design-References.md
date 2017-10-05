@@ -1,4 +1,4 @@
-References to design, tools, or assets that may refer to the framework design.
+References to tools or assets that may refer to the framework design.
 
 ## Design Tools
 - [Photoshop](http://www.adobe.com/products/photoshop.html) - General purpose tool for photo editing, design, and art
