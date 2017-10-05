@@ -14,4 +14,4 @@ Bellow are the following, that ProtoAtelier aims to provide:
 
 ### ProtoAtelier should not be limited to one focus of applications.
 
-Currently, ProtoAtelier has a more focused approach. However the project aims to provide much more to become an generalized interactive engine. 
+Currently, ProtoAtelier has a more focused approach. However the project aims to provide much more to become an generalized interactive engine. That is, 2D/3D games, web design, VR/AR, and the future of interactive applications...
