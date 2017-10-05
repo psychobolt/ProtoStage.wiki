@@ -1,3 +1,5 @@
 # Design
 
 ## Philosophy
+
+- High Fidelity
