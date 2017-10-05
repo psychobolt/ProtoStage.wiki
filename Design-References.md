@@ -6,8 +6,8 @@ References to design, tools, or assets that may refer to the design.
 - [Sketch](https://www.sketchapp.com/) - Simplistic designer for apps and multiple pages. Allows to preview on iOS devices
 
 ## Game Engines/Editors
-- [nunuStudio](https://nunustudio.org/index.html) - WebGL editor
-- [Godot](https://godotengine.org/) - Another WebGL editor, supports 2D.
+- [nunuStudio](https://nunustudio.org/index.html) - WebGL editor with few and basic features.
+- [Godot](https://godotengine.org/) - Another WebGL editor, but many features and includes 2D support.
 
 ## Machine Learning
 - [Generate Super Mario Maker levels](https://medium.com/@ageitgey/machine-learning-is-fun-part-2-a26a10b68df3) - Using recurrent neural network (RNN)
