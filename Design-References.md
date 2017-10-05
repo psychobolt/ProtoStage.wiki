@@ -1,7 +1,7 @@
 References to tools or assets that may refer to the framework design.
 
 ## Design Tools
-- [Experience Design](http://www.adobe.com/products/experience-design.html)
+- [Adobe Experience Design](http://www.adobe.com/products/experience-design.html)
 - [Wireframe.cc](https://wireframe.cc/)
 - [Precursor](https://precursorapp.com/)
 
