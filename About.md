@@ -1,4 +1,6 @@
-# Design
+# About
+
+ProtoAtelier is a graphics framework for crafting and prototyping next generation interactive applications. 
 
 ## Philosophy
 
