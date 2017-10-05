@@ -1,1 +1,3 @@
-ProtoAtelier's unofficial reference wiki for outlining the project's goals and outcomes. This wiki is for developers of the project to explode design and future planning.
+# About
+
+ProtoAtelier is a virtual world framework for crafting and prototyping the next generation of interactive applications. The purpose of this wiki is for ad-hoc creative planning and development.
