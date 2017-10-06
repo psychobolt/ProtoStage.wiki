@@ -17,7 +17,7 @@ Your concepts should avoid being lost in fancy models and graphics during initia
 UI is presented to you only when you need them.
 
 #### Iteration
-You should be able import existing models and replace sketches when your ready with to build on your final prototype. 
+You should be able import existing models and replace sketches when your ready to build on your final prototype. 
 
 #### Customization
 Create stencils to avoid repeated much work. Even dive into creating your own tools, plugins, and modules when the editor, renderer, or animator don't provide you what you want.
