@@ -9,8 +9,12 @@ ProtoAtelier's main goal is to eliminate speed bumps of interactive application 
 ### ProtoAtelier aims for simplicity more than anything. 
 
 Bellow are the following solutions, that ProtoAtelier aims to provide:
-- Limited Palette - Your concepts should avoid being lost in fancy models and graphics during initial prototyping. Instead you will get your ideas in sketch quickly with clarity.
-- Iteration - You should be able import existing models and replace sketches when your ready with to build on your final prototype. 
+
+#### Limited Palette
+Your concepts should avoid being lost in fancy models and graphics during initial prototyping. Instead you will get your ideas in sketch quickly with clarity.
+
+### Iteration
+You should be able import existing models and replace sketches when your ready with to build on your final prototype. 
 - Customization - Create stencils to avoid repeated much work. Even dive into creating your own tools, plugins, and modules when the editor, renderer, or animator don't provide you what you want.
 - Multi-platform
 
