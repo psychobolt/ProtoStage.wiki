@@ -20,7 +20,7 @@ You should be able import existing models and replace sketches when your ready w
 Create stencils to avoid repeated much work. Even dive into creating your own tools, plugins, and modules when the editor, renderer, or animator don't provide you what you want.
 
 #### Multi-platform
-You should be able to build and interact with your prototype on any platform.
+You should be able to integrate controls, build, and interact with your prototype on any platform.
 
 ### ProtoAtelier should not be limited to one focus of applications.
 
