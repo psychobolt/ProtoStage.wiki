@@ -4,7 +4,7 @@ ProtoAtelier is a graphics framework for crafting and prototyping next generatio
 
 ## Philosophy
 
-ProtoAtelier's main goal is to eliminate speed bumps of interactive application design. Other editors and prototyping tools offer more and different solutions, however with using more UI that takes users further from the original goal of prototyping, which is to lower cognitive load. That is not to say there are no other software provides better. ProtoAtelier is inspired by other software that have similar philosophy and offters a communal package and third party integrations.
+ProtoAtelier's main goal is to eliminate speed bumps of interactive application design. Other editors and prototyping tools offer more and different solutions, however with using more UI that takes users further from the original goal of prototyping, which is to lower cognitive load. That is not to say there are no other software provides better. ProtoAtelier is inspired by other software that have similar philosophy and offters a communal package along with third party integrations.
 
 ### ProtoAtelier aims for simplicity more than anything. 
 
