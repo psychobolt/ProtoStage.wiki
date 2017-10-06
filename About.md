@@ -13,6 +13,9 @@ Bellow are the following solutions, that ProtoAtelier aims to provide:
 #### Limited Palette
 Your concepts should avoid being lost in fancy models and graphics during initial prototyping. Instead you will get your ideas in sketch quickly with clarity.
 
+### Context Sensitive UI
+UI is presented to you only when you need them.
+
 #### Iteration
 You should be able import existing models and replace sketches when your ready with to build on your final prototype. 
 
