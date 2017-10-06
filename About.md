@@ -20,7 +20,7 @@ UI is presented to you only when you need them.
 You should be able import existing models and replace sketches when your ready to build on your final prototype. 
 
 #### Customization
-Create stencils to avoid repeated much work. Even dive into creating your own tools, plugins, and modules when the editor, renderer, or animator don't provide you what you want.
+Create stencils to avoid repeating work. Even dive into creating your own tools, plugins, and modules when the editor, renderer, or animator don't provide you what you want.
 
 #### Multi-platform
 You should be able to integrate controls, build, and interact with your prototype on any platform.
