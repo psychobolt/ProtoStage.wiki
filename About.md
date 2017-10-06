@@ -31,7 +31,7 @@ ProtoAtelier is inspired by other software that have similar philosophy and offe
 
 ### ProtoAtelier should not be limited to one focus of applications.
 
-Currently, ProtoAtelier is limited to a small area of applications. However the project aims to provide much more to become an generalized interactive engine, that is: 2D/3D games, web design, VR/AR, animation, and the future of interactive applications. 
+Currently, ProtoAtelier is limited to a small area of applications. However the project aims to provide much more to become an generalized interactive engine, that is: 2D/3D games, web design, VR/AR, animation, and any interactive applications in the future. 
 
 ### ProtoAtelier embraces Open Source
 
