@@ -8,8 +8,8 @@ ProtoAtelier's main goal is to eliminate speed bumps of interactive application 
 
 ### ProtoAtelier aims for simplicity more than anything. 
 
-Bellow are the following, that ProtoAtelier aims to provide:
-- Limited Palette - Your concepts should avoid being lost in fancy models and graphics during initial prototyping. Instead you will get clarity with your prototypes in sketch.
+Bellow are the following solutions, that ProtoAtelier aims to provide:
+- Limited Palette - Your concepts should avoid being lost in fancy models and graphics during initial prototyping. Instead you will get your ideas in sketch as quickly with clarity.
 - High Fidelity
 
 ### ProtoAtelier should not be limited to one focus of applications.
