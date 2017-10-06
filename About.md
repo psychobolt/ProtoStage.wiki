@@ -27,7 +27,7 @@ You should be able to integrate controls, build, and interact with your prototyp
 
 ### ProtoAtelier is not just another editor.
 
-That is not to say there are no other software provides better. ProtoAtelier is inspired by other software that have similar philosophy and offers a communal package along with third party integrations.
+ProtoAtelier is inspired by other software that have similar philosophy and offers a communal package along with third party integrations.
 
 ### ProtoAtelier should not be limited to one focus of applications.
 
