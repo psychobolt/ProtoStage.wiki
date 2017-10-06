@@ -18,4 +18,4 @@ Currently, ProtoAtelier is limited to a small area of applications. However the 
 
 ### ProtoAtelier embraces Open Source
 
-We shall tackle new kinds of medium in the future, and it is ever most important to keep our same philosophy and aims. As the complexity of the framework grows, we wish to to answer many questions and concerns, in which as developers of the framework can only manage so much complex overhead. Therefore, we'd like to share and embrace solutions openly with the Open Source community.
+We shall tackle new kinds of medium in the future, and it is ever most important to keep our same philosophy and aims. As the complexity of the framework grows, we wish to to answer many questions and concerns, in which as developers of the framework can only manage so much complex overhead. Therefore, we'd like to share and embrace solutions openly with the Open Source community on GitHub. Upon official release, we plan to open a forum to support users.
