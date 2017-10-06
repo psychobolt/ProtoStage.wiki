@@ -15,8 +15,12 @@ Your concepts should avoid being lost in fancy models and graphics during initia
 
 ### Iteration
 You should be able import existing models and replace sketches when your ready with to build on your final prototype. 
-- Customization - Create stencils to avoid repeated much work. Even dive into creating your own tools, plugins, and modules when the editor, renderer, or animator don't provide you what you want.
-- Multi-platform
+
+### Customization
+Create stencils to avoid repeated much work. Even dive into creating your own tools, plugins, and modules when the editor, renderer, or animator don't provide you what you want.
+
+### Multi-platform
+You should be able to test your prototype on any platform.
 
 ### ProtoAtelier should not be limited to one focus of applications.
 
