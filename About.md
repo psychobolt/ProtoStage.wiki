@@ -1,6 +1,6 @@
 # About
 
-ProtoAtelier is a graphics framework for crafting and prototyping next generation interactive applications. We're building ProtoAtelier  utilizing web technologies from ground up to address the complex needs of interactive app designers.
+ProtoAtelier is a graphics framework for crafting and prototyping next generation interactive applications. We're building ProtoAtelier utilizing web technologies from ground up to address the complex needs of interactive app designers.
 
 ## Philosophy
 
@@ -10,8 +10,12 @@ ProtoAtelier's main goal is to eliminate speed bumps of interactive application 
 
 Bellow are the following solutions, that ProtoAtelier aims to provide:
 - Limited Palette - Your concepts should avoid being lost in fancy models and graphics during initial prototyping. Instead you will get your ideas in sketch quickly with clarity.
-- Auto-assist 
+- Customization - You should be able import existing models and replace sketches with finalized models. Create stencils to avoid repeated much work. Even dive into creating your own tools, plugins, and modules when the editor, renderer, or animator doesn't provide you what you want.
 
 ### ProtoAtelier should not be limited to one focus of applications.
 
-Currently, ProtoAtelier is limited to a small area of applications. However the project aims to provide much more to become an generalized interactive engine, that is: 2D/3D games, web design, VR/AR, and the future of interactive applications. However, as we tackle these new kinds of medium, it is ever most important to keep our same philosophy and aims.
+Currently, ProtoAtelier is limited to a small area of applications. However the project aims to provide much more to become an generalized interactive engine, that is: 2D/3D games, web design, VR/AR, and the future of interactive applications. 
+
+### ProtoAtelier embraces Open Source
+
+We shall tackle new kinds of medium in the future, and it is ever most important to keep our same philosophy and aims. As the complexity of the framework grows, we wish to to answer many the designers concerns. Therefore, as developers of the framework we can only manage so much complex overhead.
