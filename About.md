@@ -1,6 +1,6 @@
 # About
 
-ProtoAtelier is a graphics framework for crafting and prototyping next generation interactive applications. We're building ProtoAtelier utilizing web technologies from ground up to address the complex needs of interactive app designers.
+ProtoAtelier is a graphics framework for crafting and prototyping next generation interactive applications. We're building ProtoAtelier utilizing web technologies from ground up to address the complex needs of interactive applications.
 
 ## Philosophy
 
