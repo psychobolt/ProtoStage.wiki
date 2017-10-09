@@ -8,7 +8,6 @@ References to tools or assets that may refer to the framework design.
 
 ## 3D Modeling Tools
 - [Smoothie-3D](http://www.smoothie-3d.com) - Turn images into 3D models by outlining parts of the image.
-- [Gravity Sketch](https://www.gravitysketch.com/) - Sketch and design in 3D with VR.
 - [Doodle 3D](https://www.doodle3d.com/) - Transform 2D drawings to 3D.
 
 ## Game Engines/Editors
