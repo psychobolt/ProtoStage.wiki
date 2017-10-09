@@ -6,6 +6,11 @@ References to tools or assets that may refer to the framework design.
 - [Precursor](https://precursorapp.com/)
 - [Balsamiq](https://balsamiq.com/)
 
+## 3D Modeling Tools
+- [Smoothie 3D](http://www.smoothie-3d.com)
+- [Gravity Sketch](https://www.gravitysketch.com/)
+- [Doodle 3D](https://www.doodle3d.com/)
+
 ## Game Engines/Editors
 - [nunuStudio](https://nunustudio.org/index.html) - WebGL editor with few and basic features.
 - [Godot](https://godotengine.org/) - An OpenSource Game editor that has many features and includes 2D support.
