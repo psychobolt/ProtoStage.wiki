@@ -1,7 +1,7 @@
 References to tools or assets that may refer to the framework design.
 
 ## Design Tools
-- [Adobe Experience Design](http://www.adobe.com/products/experience-design.html)
+- [Adobe Experience Design](http://www.adobe.com/products/xd.html)
 - [Proto.io](https://proto.io/)
 - [Tumult Hype](http://tumult.com/hype/)
 - [RapidUI](https://rapidui.io/)
