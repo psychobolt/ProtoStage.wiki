@@ -1,6 +1,6 @@
 # About
 
-ProtoAtelier is a upcoming simplistic editor for crafting and prototyping next generation interactive applications. We're building ProtoStage utilizing web technologies from ground up to address the complex needs of interactive applications.
+ProtoStage is a upcoming simplistic editor for crafting and prototyping next generation interactive applications. We're building ProtoStage utilizing web technologies from ground up to address the complex needs of interactive applications.
 
 ## Philosophy
 
